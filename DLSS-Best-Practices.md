@@ -17,12 +17,13 @@ Notes on how this project meets recommended best-practices, documented at
   - [x] open source (as noted above)
   - [ ] use the config gem for configuration management
   - [ ] implemented continuous integration
-    - [ ] travis
-    - [ ] code coverage
+    - [x] travis
+    - [x] code coverage
     - [ ] code style checking
   - [ ] default rails database
     - the `Sidekiq` framework is based on a `Redis` backend
   - [ ] use rspec-rails
+    - this `Sinatra` app uses `rack/test` and `rspec`
 
 ### Documentation
 - https://github.com/sul-dlss/DeveloperPlaybook/tree/master/best-practices/documentation
@@ -34,4 +35,4 @@ Notes on how this project meets recommended best-practices, documented at
 
 ### Deployment
 - https://github.com/sul-dlss/DeveloperPlaybook/blob/master/best-practices/deployment.md
-  - [x] uses capistrano
+  - [x] uses Capistrano
