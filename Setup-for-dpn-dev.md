@@ -57,34 +57,25 @@ git checkout dpn-dev-sync
 cp -rlf * ../
 ```
 
-#### Update Configs
+#### Updates
 
 Push any changes to git@github.com:sul-dlss/shared_configs.git and then:
 ```sh
-# ssh for admin access and then:
-cd ~/dpn-sync/shared/repo_configs
-git fetch --all
-git reset --hard origin/dpn-dev-sync
-cp -rlf * ../
-```
-
-
-
-
-- After this setup, check the Sidekiq dashboard on dpn-dev at
-  - https://dpn-dev.stanford.edu/sidekiq
-
-#### Configuration Updates
-
-```sh
 # 1. modify, commit and push changes to
 #    https://github.com/sul-dlss/shared_configs/tree/dpn-dev-sync
-# 2. ssh onto the server as the application user
+# 2. ssh for admin access and then:
 cd ~/dpn-sync/shared/repo_configs
 git fetch --all
 git reset --hard origin/dpn-dev-sync
 cp -rlf * ../
 ```
+
+
+## Sikekiq Dashboard
+
+- View the Sidekiq dashboard at
+  - https://dpn-dev.stanford.edu/sidekiq
+
 
 ## Node Configuration for DPN-DEV
 
