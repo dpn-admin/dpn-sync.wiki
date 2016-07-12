@@ -45,10 +45,31 @@ Some shared configuration files are kept in our private repositories at
 #### Initial Setup
 
 ```sh
-# after ssh for admin access
-cd ~/dpn-sync/current/
-#TODO
+git clone git@github.com:sul-dlss/dpn-sync.git
+cd dpn-sync
+bundle install
+bundle exec cap development deploy:check # accept 'master' branch
+# ssh for admin access and then:
+cd ~/dpn-sync/shared
+git clone git@github.com:sul-dlss/shared_configs.git repo_configs
+cd repo_configs
+git checkout dpn-dev-sync
+cp -rlf * ../
 ```
+
+#### Update Configs
+
+Push any changes to git@github.com:sul-dlss/shared_configs.git and then:
+```sh
+# ssh for admin access and then:
+cd ~/dpn-sync/shared/repo_configs
+git fetch --all
+git reset --hard origin/dpn-dev-sync
+cp -rlf * ../
+```
+
+
+
 
 - After this setup, check the Sidekiq dashboard on dpn-dev at
   - https://dpn-dev.stanford.edu/sidekiq
