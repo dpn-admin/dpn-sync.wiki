@@ -2,11 +2,11 @@
 
 ## Synchronization
 
-This [`dpn-sync`](https://github.com/sul-dlss/dpn-sync) project will synchronize registry records across the DPN nodes.  The registry data is the responsibility of the [`dpn-server`](https://github.com/sul-dlss/dpn-server) project.
+This [`dpn-sync`](https://github.com/dpn-admin/dpn-sync) project will synchronize registry records across the DPN nodes.  The registry data is the responsibility of the [`dpn-server`](https://github.com/dpn-admin/dpn-server) project.
 
 ## Deployment
 ```sh
-git clone git@github.com:sul-dlss/dpn-sync.git
+git clone git@github.com:dpn-admin/dpn-sync.git
 git checkout master
 bundle install
 bundle exec cap development deploy
@@ -37,15 +37,15 @@ Notes on `bundle-audit`:
 ## Configuration
 
 The `dpn-dev` system is deployed using the `development` environment, see
-- https://github.com/sul-dlss/dpn-sync/blob/sdr/config/environments/development.rb
+- https://github.com/dpn-admin/dpn-sync/blob/master/config/environments/development.rb
 
-Some shared configuration files are kept in our private repositories at
+Some shared configuration files are kept in a private repository at
 - [private] https://github.com/sul-dlss/shared_configs/tree/dpn-dev-sync
 
 #### Initial Setup
 
 ```sh
-git clone git@github.com:sul-dlss/dpn-sync.git
+git clone git@github.com:dpn-admin/dpn-sync.git
 cd dpn-sync
 bundle install
 bundle exec cap development deploy:check # accept 'master' branch
