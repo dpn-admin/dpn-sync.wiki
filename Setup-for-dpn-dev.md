@@ -69,11 +69,13 @@ cp -rlf * ../
 ```
 
 
-## Sikekiq Dashboard
+## Service Dashboards
 
 - View the Sidekiq dashboard at
   - https://dpn-dev.stanford.edu/sync/sidekiq
 
+- View the system status at
+  - https://dpn-dev.stanford.edu/sync/status
 
 ## Node Configuration for DPN-DEV
 
