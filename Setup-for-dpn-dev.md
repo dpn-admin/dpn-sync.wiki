@@ -9,7 +9,7 @@ This [`dpn-sync`](https://github.com/dpn-admin/dpn-sync) project will synchroniz
 git clone git@github.com:dpn-admin/dpn-sync.git
 git checkout master
 bundle install
-bundle exec cap development deploy
+bundle exec cap dev deploy
 # accept the 'master' branch
 ```
 
@@ -36,8 +36,8 @@ Notes on `bundle-audit`:
 
 ## Configuration
 
-The `dpn-dev` system is deployed using the `development` environment, see
-- https://github.com/dpn-admin/dpn-sync/blob/master/config/environments/development.rb
+The `dpn-dev` system is deployed using the `production` environment, see
+- https://github.com/dpn-admin/dpn-sync/blob/master/config/environments/production.rb
 
 Some shared configuration files are kept in a private repository at
 - [private] https://github.com/sul-dlss/shared_configs/tree/dpn-dev-sync
@@ -48,7 +48,7 @@ Some shared configuration files are kept in a private repository at
 git clone git@github.com:dpn-admin/dpn-sync.git
 cd dpn-sync
 bundle install
-bundle exec cap development deploy:check # accept 'master' branch
+bundle exec cap dev deploy:check # accept 'master' branch
 # ssh for admin access and then:
 cd ~/dpn-sync/shared
 git clone git@github.com:sul-dlss/shared_configs.git repo_configs
@@ -74,10 +74,11 @@ cp -rlf * ../
 ## Sikekiq Dashboard
 
 - View the Sidekiq dashboard at
-  - https://dpn-dev.stanford.edu/sidekiq
+  - https://dpn-dev.stanford.edu/sync/sidekiq
 
 
 ## Node Configuration for DPN-DEV
 
-The dpn-dev nodes are described in a shared google-doc (request access to read and edit that document from the DPN project administrators).  Using the google-doc information, ... TODO ...
-
+The dpn-dev nodes are described in a shared google-doc (request access to read and edit that document from the DPN project administrators).  Using the google-doc information, update the data in the `production` environment, see
+- [private] https://github.com/sul-dlss/shared_configs/tree/dpn-dev-sync
+  - config/environments/production.rb
