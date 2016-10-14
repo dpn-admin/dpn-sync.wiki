@@ -37,10 +37,8 @@ Notes on `bundle-audit`:
 ## Configuration
 
 The `dpn-dev` system is deployed using the `production` environment, see
-- https://github.com/dpn-admin/dpn-sync/blob/master/config/environments/production.rb
-
-Some shared configuration files are kept in a private repository at
 - [private] https://github.com/sul-dlss/shared_configs/tree/dpn-dev-sync
+  - config/environments/production.rb
 
 #### Initial Setup
 
