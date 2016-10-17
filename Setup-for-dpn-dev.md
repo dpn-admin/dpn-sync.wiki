@@ -68,6 +68,15 @@ git reset --hard origin/dpn-dev-sync
 cp -rlf * ../
 ```
 
+#### Restart
+
+Do a config update, as above, and then use capistrano tasks to restart services:
+```sh
+# 1. restart the sidekiq background jobs
+cap dev sidekiq:rolling_restart
+# 2. restart the web app
+cap dev deploy:restart
+```
 
 ## Service Dashboards
 
